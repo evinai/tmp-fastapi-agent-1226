@@ -29,6 +29,8 @@ Outside this folder:
 
 Avoid repeating the same rule across these files; contradictions have no guaranteed precedence.
 
+For the full guideline, including MCP servers and hooks, see [when-to-use-what.md](./when-to-use-what.md).
+
 ## Verify
 
 Run Chat: Open Customizations to confirm each file is discovered, then start a new chat and check the response References.
